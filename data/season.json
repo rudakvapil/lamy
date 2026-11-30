@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-11-29T19:37:01.940106+00:00",
+    "updated_at": "2026-11-30T01:39:46.929571+00:00",
     "current_gw": 12,
     "season": "2026/27",
     "league_id": 199256,
@@ -5382,7 +5382,7 @@
       "web_name": "Ajayi",
       "team": 11,
       "element_type": 2,
-      "total_points": 49
+      "total_points": 51
     },
     "280": {
       "web_name": "Coyle",
