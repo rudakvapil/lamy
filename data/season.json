@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T12:34:05.442144+00:00",
-    "current_gw": 12,
+    "updated_at": "2026-12-02T11:23:31.146616+00:00",
+    "current_gw": 13,
     "season": "2026/27",
     "league_id": 199256,
     "total_matches": 144,
@@ -1532,42 +1532,42 @@
       {
         "id": 411,
         "name": "Haaland",
-        "appearances": 92,
+        "appearances": 100,
         "pos": 4,
         "total_points": 81
       },
       {
         "id": 8,
         "name": "Calafiori",
-        "appearances": 79,
+        "appearances": 83,
         "pos": 2,
         "total_points": 58
       },
       {
         "id": 40,
         "name": "Rogers",
-        "appearances": 71,
+        "appearances": 79,
         "pos": 3,
         "total_points": 59
       },
       {
         "id": 496,
         "name": "Kinsky",
-        "appearances": 58,
+        "appearances": 66,
         "pos": 1,
         "total_points": 53
       },
       {
         "id": 124,
         "name": "Groß",
-        "appearances": 55,
+        "appearances": 60,
         "pos": 3,
         "total_points": 76
       },
       {
         "id": 115,
         "name": "De Cuyper",
-        "appearances": 53,
+        "appearances": 58,
         "pos": 2,
         "total_points": 78
       },
@@ -1581,7 +1581,7 @@
       {
         "id": 31,
         "name": "Konsa",
-        "appearances": 40,
+        "appearances": 45,
         "pos": 2,
         "total_points": 59
       },
@@ -1595,9 +1595,23 @@
       {
         "id": 154,
         "name": "Palmer",
-        "appearances": 29,
+        "appearances": 32,
         "pos": 3,
         "total_points": 51
+      },
+      {
+        "id": 166,
+        "name": "N.Jackson",
+        "appearances": 32,
+        "pos": 4,
+        "total_points": 58
+      },
+      {
+        "id": 68,
+        "name": "Tavernier",
+        "appearances": 31,
+        "pos": 3,
+        "total_points": 76
       },
       {
         "id": 368,
@@ -1614,25 +1628,18 @@
         "total_points": 49
       },
       {
-        "id": 166,
-        "name": "N.Jackson",
-        "appearances": 25,
-        "pos": 4,
-        "total_points": 58
-      },
-      {
-        "id": 68,
-        "name": "Tavernier",
-        "appearances": 24,
-        "pos": 3,
-        "total_points": 76
-      },
-      {
         "id": 426,
         "name": "B.Fernandes",
         "appearances": 23,
         "pos": 3,
         "total_points": 51
+      },
+      {
+        "id": 112,
+        "name": "Van Hecke",
+        "appearances": 23,
+        "pos": 2,
+        "total_points": 70
       },
       {
         "id": 346,
@@ -1656,18 +1663,11 @@
         "total_points": 63
       },
       {
-        "id": 112,
-        "name": "Van Hecke",
-        "appearances": 16,
-        "pos": 2,
-        "total_points": 70
-      },
-      {
-        "id": 15,
-        "name": "Ødegaard",
-        "appearances": 15,
+        "id": 366,
+        "name": "Wirtz",
+        "appearances": 19,
         "pos": 3,
-        "total_points": 56
+        "total_points": 67
       }
     ],
     "differentials": [
@@ -1689,40 +1689,6 @@
         ]
       },
       {
-        "id": 334,
-        "name": "Muharemović",
-        "total_points": 66,
-        "owners": [
-          "Rudolf Kvapil"
-        ]
-      },
-      {
-        "id": 385,
-        "name": "Trafford",
-        "total_points": 63,
-        "owners": [
-          "Martin Válek"
-        ]
-      },
-      {
-        "id": 31,
-        "name": "Konsa",
-        "total_points": 59,
-        "owners": [
-          "Marek Palán",
-          "Libor Pechoč"
-        ]
-      },
-      {
-        "id": 8,
-        "name": "Calafiori",
-        "total_points": 58,
-        "owners": [
-          "Jaroslav Bureš",
-          "Rudolf Kvapil"
-        ]
-      },
-      {
         "id": 236,
         "name": "Dewsbury-Hall",
         "total_points": 58,
@@ -1739,28 +1705,11 @@
         ]
       },
       {
-        "id": 346,
-        "name": "Calvert-Lewin",
-        "total_points": 55,
+        "id": 362,
+        "name": "Jacquet",
+        "total_points": 54,
         "owners": [
           "Lukáš Kapinus"
-        ]
-      },
-      {
-        "id": 154,
-        "name": "Palmer",
-        "total_points": 51,
-        "owners": [
-          "Michal Krautwurm",
-          "Martin Válek"
-        ]
-      },
-      {
-        "id": 336,
-        "name": "Okafor",
-        "total_points": 46,
-        "owners": [
-          "Martin Holub"
         ]
       }
     ],
@@ -1768,7 +1717,7 @@
       {
         "id": 411,
         "name": "Haaland",
-        "times": 61
+        "times": 67
       },
       {
         "id": 165,
@@ -1801,6 +1750,11 @@
         "times": 2
       },
       {
+        "id": 366,
+        "name": "Wirtz",
+        "times": 2
+      },
+      {
         "id": 154,
         "name": "Palmer",
         "times": 2
@@ -1808,11 +1762,6 @@
       {
         "id": 379,
         "name": "Isak",
-        "times": 1
-      },
-      {
-        "id": 79,
-        "name": "Evanilson",
         "times": 1
       }
     ],
@@ -1822,17 +1771,27 @@
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 115,
             "name": "De Cuyper",
-            "gws": 11
+            "gws": 12
           },
           {
             "id": 8,
             "name": "Calafiori",
             "gws": 10
+          },
+          {
+            "id": 40,
+            "name": "Rogers",
+            "gws": 10
+          },
+          {
+            "id": 496,
+            "name": "Kinsky",
+            "gws": 9
           },
           {
             "id": 124,
@@ -1845,19 +1804,14 @@
             "gws": 9
           },
           {
-            "id": 40,
-            "name": "Rogers",
-            "gws": 9
-          },
-          {
-            "id": 496,
-            "name": "Kinsky",
-            "gws": 8
-          },
-          {
             "id": 15,
             "name": "Ødegaard",
             "gws": 7
+          },
+          {
+            "id": 4,
+            "name": "Gabriel",
+            "gws": 6
           },
           {
             "id": 165,
@@ -1870,23 +1824,18 @@
             "gws": 6
           },
           {
-            "id": 4,
-            "name": "Gabriel",
+            "id": 68,
+            "name": "Tavernier",
+            "gws": 5
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
             "gws": 5
           },
           {
             "id": 1,
             "name": "Raya",
-            "gws": 4
-          },
-          {
-            "id": 68,
-            "name": "Tavernier",
-            "gws": 4
-          },
-          {
-            "id": 166,
-            "name": "N.Jackson",
             "gws": 4
           },
           {
@@ -1899,7 +1848,7 @@
           {
             "id": 411,
             "name": "Haaland",
-            "times": 7
+            "times": 8
           },
           {
             "id": 165,
@@ -1909,7 +1858,8 @@
         ],
         "chips": {
           "7": "3xc",
-          "12": "wildcard"
+          "12": "wildcard",
+          "13": "bboost"
         },
         "gw_points": {
           "1": 58,
@@ -1923,7 +1873,8 @@
           "9": 63,
           "10": 60,
           "11": 30,
-          "12": 60
+          "12": 60,
+          "13": 0
         },
         "cap_history": [
           {
@@ -1997,6 +1948,12 @@
             "player_id": 411,
             "player": "Haaland",
             "gw_total": 60
+          },
+          {
+            "gw": 13,
+            "player_id": 411,
+            "player": "Haaland",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -2004,8 +1961,8 @@
           89
         ],
         "worst_gw": [
-          11,
-          30
+          13,
+          0
         ],
         "bench_points": 98,
         "hits_cost": 36,
@@ -2016,7 +1973,12 @@
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 12
+            "gws": 13
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "gws": 11
           },
           {
             "id": 1,
@@ -2024,9 +1986,9 @@
             "gws": 10
           },
           {
-            "id": 124,
-            "name": "Groß",
-            "gws": 10
+            "id": 115,
+            "name": "De Cuyper",
+            "gws": 9
           },
           {
             "id": 8,
@@ -2034,14 +1996,9 @@
             "gws": 8
           },
           {
-            "id": 115,
-            "name": "De Cuyper",
-            "gws": 8
-          },
-          {
             "id": 40,
             "name": "Rogers",
-            "gws": 7
+            "gws": 8
           },
           {
             "id": 165,
@@ -2051,6 +2008,11 @@
           {
             "id": 391,
             "name": "Gvardiol",
+            "gws": 6
+          },
+          {
+            "id": 68,
+            "name": "Tavernier",
             "gws": 6
           },
           {
@@ -2074,26 +2036,21 @@
             "gws": 5
           },
           {
-            "id": 68,
-            "name": "Tavernier",
+            "id": 31,
+            "name": "Konsa",
             "gws": 5
           },
           {
-            "id": 94,
-            "name": "Schade",
-            "gws": 4
-          },
-          {
-            "id": 31,
-            "name": "Konsa",
-            "gws": 4
+            "id": 166,
+            "name": "N.Jackson",
+            "gws": 5
           }
         ],
         "top_captains": [
           {
             "id": 411,
             "name": "Haaland",
-            "times": 9
+            "times": 10
           },
           {
             "id": 426,
@@ -2127,7 +2084,8 @@
           "9": 51,
           "10": 60,
           "11": 33,
-          "12": 49
+          "12": 49,
+          "13": 0
         },
         "cap_history": [
           {
@@ -2201,6 +2159,12 @@
             "player_id": 379,
             "player": "Isak",
             "gw_total": 49
+          },
+          {
+            "gw": 13,
+            "player_id": 411,
+            "player": "Haaland",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -2208,10 +2172,10 @@
           111
         ],
         "worst_gw": [
-          11,
-          33
+          13,
+          0
         ],
-        "bench_points": 127,
+        "bench_points": 128,
         "hits_cost": 8,
         "transfers": 12
       },
@@ -2220,12 +2184,17 @@
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 8,
             "name": "Calafiori",
-            "gws": 10
+            "gws": 11
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "gws": 11
           },
           {
             "id": 346,
@@ -2233,9 +2202,9 @@
             "gws": 10
           },
           {
-            "id": 124,
-            "name": "Groß",
-            "gws": 10
+            "id": 496,
+            "name": "Kinsky",
+            "gws": 8
           },
           {
             "id": 87,
@@ -2253,8 +2222,8 @@
             "gws": 7
           },
           {
-            "id": 496,
-            "name": "Kinsky",
+            "id": 40,
+            "name": "Rogers",
             "gws": 7
           },
           {
@@ -2265,11 +2234,6 @@
           {
             "id": 165,
             "name": "João Pedro",
-            "gws": 6
-          },
-          {
-            "id": 40,
-            "name": "Rogers",
             "gws": 6
           },
           {
@@ -2288,16 +2252,16 @@
             "gws": 4
           },
           {
-            "id": 532,
-            "name": "Ballard",
-            "gws": 3
+            "id": 115,
+            "name": "De Cuyper",
+            "gws": 4
           }
         ],
         "top_captains": [
           {
             "id": 411,
             "name": "Haaland",
-            "times": 8
+            "times": 9
           },
           {
             "id": 426,
@@ -2335,7 +2299,8 @@
           "9": 48,
           "10": 59,
           "11": 56,
-          "12": 56
+          "12": 56,
+          "13": 0
         },
         "cap_history": [
           {
@@ -2409,6 +2374,12 @@
             "player_id": 40,
             "player": "Rogers",
             "gw_total": 56
+          },
+          {
+            "gw": 13,
+            "player_id": 411,
+            "player": "Haaland",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -2416,8 +2387,8 @@
           102
         ],
         "worst_gw": [
-          3,
-          40
+          13,
+          0
         ],
         "bench_points": 116,
         "hits_cost": 4,
@@ -2428,22 +2399,22 @@
           {
             "id": 8,
             "name": "Calafiori",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 496,
             "name": "Kinsky",
-            "gws": 10
+            "gws": 11
           },
           {
             "id": 40,
             "name": "Rogers",
-            "gws": 9
+            "gws": 10
           },
           {
             "id": 115,
@@ -2453,7 +2424,7 @@
           {
             "id": 31,
             "name": "Konsa",
-            "gws": 7
+            "gws": 8
           },
           {
             "id": 426,
@@ -2469,6 +2440,16 @@
             "id": 453,
             "name": "Barnes",
             "gws": 6
+          },
+          {
+            "id": 79,
+            "name": "Evanilson",
+            "gws": 5
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "gws": 5
           },
           {
             "id": 368,
@@ -2489,23 +2470,13 @@
             "id": 480,
             "name": "Gibbs-White",
             "gws": 4
-          },
-          {
-            "id": 464,
-            "name": "Wissa",
-            "gws": 4
-          },
-          {
-            "id": 79,
-            "name": "Evanilson",
-            "gws": 4
           }
         ],
         "top_captains": [
           {
             "id": 411,
             "name": "Haaland",
-            "times": 8
+            "times": 9
           },
           {
             "id": 426,
@@ -2525,7 +2496,8 @@
         ],
         "chips": {
           "5": "wildcard",
-          "7": "3xc"
+          "7": "3xc",
+          "13": "bboost"
         },
         "gw_points": {
           "1": 49,
@@ -2539,7 +2511,8 @@
           "9": 60,
           "10": 63,
           "11": 45,
-          "12": 56
+          "12": 56,
+          "13": 1
         },
         "cap_history": [
           {
@@ -2613,6 +2586,12 @@
             "player_id": 166,
             "player": "N.Jackson",
             "gw_total": 56
+          },
+          {
+            "gw": 13,
+            "player_id": 411,
+            "player": "Haaland",
+            "gw_total": 1
           }
         ],
         "best_gw": [
@@ -2620,29 +2599,29 @@
           96
         ],
         "worst_gw": [
-          5,
-          37
+          13,
+          1
         ],
         "bench_points": 91,
         "hits_cost": 8,
-        "transfers": 12
+        "transfers": 13
       },
       "125278": {
         "top_players": [
           {
             "id": 496,
             "name": "Kinsky",
-            "gws": 11
+            "gws": 12
           },
           {
             "id": 8,
             "name": "Calafiori",
-            "gws": 11
+            "gws": 12
           },
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 11
+            "gws": 12
           },
           {
             "id": 427,
@@ -2652,6 +2631,16 @@
           {
             "id": 40,
             "name": "Rogers",
+            "gws": 10
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "gws": 9
+          },
+          {
+            "id": 15,
+            "name": "Ødegaard",
             "gws": 9
           },
           {
@@ -2660,18 +2649,13 @@
             "gws": 8
           },
           {
-            "id": 124,
-            "name": "Groß",
-            "gws": 8
-          },
-          {
-            "id": 15,
-            "name": "Ødegaard",
-            "gws": 8
-          },
-          {
             "id": 165,
             "name": "João Pedro",
+            "gws": 6
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
             "gws": 6
           },
           {
@@ -2690,26 +2674,21 @@
             "gws": 5
           },
           {
-            "id": 115,
-            "name": "De Cuyper",
+            "id": 379,
+            "name": "Isak",
             "gws": 5
           },
           {
-            "id": 557,
-            "name": "Tzolis",
-            "gws": 4
-          },
-          {
-            "id": 379,
-            "name": "Isak",
-            "gws": 4
+            "id": 79,
+            "name": "Evanilson",
+            "gws": 5
           }
         ],
         "top_captains": [
           {
             "id": 411,
             "name": "Haaland",
-            "times": 9
+            "times": 10
           },
           {
             "id": 426,
@@ -2744,7 +2723,8 @@
           "9": 46,
           "10": 60,
           "11": 55,
-          "12": 55
+          "12": 55,
+          "13": 0
         },
         "cap_history": [
           {
@@ -2818,6 +2798,12 @@
             "player_id": 411,
             "player": "Haaland",
             "gw_total": 55
+          },
+          {
+            "gw": 13,
+            "player_id": 411,
+            "player": "Haaland",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -2825,28 +2811,33 @@
           107
         ],
         "worst_gw": [
-          9,
-          46
+          13,
+          0
         ],
-        "bench_points": 120,
+        "bench_points": 128,
         "hits_cost": 0,
-        "transfers": 9
+        "transfers": 11
       },
       "1034876": {
         "top_players": [
           {
             "id": 236,
             "name": "Dewsbury-Hall",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 40,
             "name": "Rogers",
-            "gws": 10
+            "gws": 11
           },
           {
             "id": 411,
             "name": "Haaland",
+            "gws": 10
+          },
+          {
+            "id": 31,
+            "name": "Konsa",
             "gws": 9
           },
           {
@@ -2855,19 +2846,14 @@
             "gws": 8
           },
           {
-            "id": 31,
-            "name": "Konsa",
-            "gws": 8
-          },
-          {
             "id": 115,
             "name": "De Cuyper",
-            "gws": 7
+            "gws": 8
           },
           {
             "id": 496,
             "name": "Kinsky",
-            "gws": 6
+            "gws": 7
           },
           {
             "id": 165,
@@ -2877,6 +2863,11 @@
           {
             "id": 449,
             "name": "Hall",
+            "gws": 6
+          },
+          {
+            "id": 124,
+            "name": "Groß",
             "gws": 6
           },
           {
@@ -2890,23 +2881,18 @@
             "gws": 5
           },
           {
-            "id": 124,
-            "name": "Groß",
+            "id": 68,
+            "name": "Tavernier",
+            "gws": 5
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
             "gws": 5
           },
           {
             "id": 399,
             "name": "Cherki",
-            "gws": 4
-          },
-          {
-            "id": 68,
-            "name": "Tavernier",
-            "gws": 4
-          },
-          {
-            "id": 166,
-            "name": "N.Jackson",
             "gws": 4
           }
         ],
@@ -2952,7 +2938,8 @@
           "9": 65,
           "10": 64,
           "11": 36,
-          "12": 56
+          "12": 56,
+          "13": 0
         },
         "cap_history": [
           {
@@ -3026,6 +3013,12 @@
             "player_id": 166,
             "player": "N.Jackson",
             "gw_total": 56
+          },
+          {
+            "gw": 13,
+            "player_id": 366,
+            "player": "Wirtz",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -3033,10 +3026,10 @@
           83
         ],
         "worst_gw": [
-          8,
-          35
+          13,
+          0
         ],
-        "bench_points": 190,
+        "bench_points": 193,
         "hits_cost": 0,
         "transfers": 10
       },
@@ -3045,27 +3038,27 @@
           {
             "id": 40,
             "name": "Rogers",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 8,
             "name": "Calafiori",
-            "gws": 10
+            "gws": 11
           },
           {
             "id": 496,
             "name": "Kinsky",
-            "gws": 9
+            "gws": 10
           },
           {
             "id": 154,
             "name": "Palmer",
-            "gws": 9
+            "gws": 10
           },
           {
             "id": 31,
@@ -3093,6 +3086,11 @@
             "gws": 6
           },
           {
+            "id": 366,
+            "name": "Wirtz",
+            "gws": 5
+          },
+          {
             "id": 368,
             "name": "Szoboszlai",
             "gws": 5
@@ -3103,18 +3101,13 @@
             "gws": 5
           },
           {
-            "id": 366,
-            "name": "Wirtz",
-            "gws": 4
+            "id": 79,
+            "name": "Evanilson",
+            "gws": 5
           },
           {
             "id": 12,
             "name": "Saka",
-            "gws": 4
-          },
-          {
-            "id": 464,
-            "name": "Wissa",
             "gws": 4
           }
         ],
@@ -3122,7 +3115,7 @@
           {
             "id": 411,
             "name": "Haaland",
-            "times": 9
+            "times": 10
           },
           {
             "id": 154,
@@ -3156,7 +3149,8 @@
           "9": 69,
           "10": 72,
           "11": 39,
-          "12": 57
+          "12": 57,
+          "13": 0
         },
         "cap_history": [
           {
@@ -3230,6 +3224,12 @@
             "player_id": 79,
             "player": "Evanilson",
             "gw_total": 57
+          },
+          {
+            "gw": 13,
+            "player_id": 411,
+            "player": "Haaland",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -3237,8 +3237,8 @@
           89
         ],
         "worst_gw": [
-          11,
-          39
+          13,
+          0
         ],
         "bench_points": 124,
         "hits_cost": 0,
@@ -3249,7 +3249,7 @@
           {
             "id": 411,
             "name": "Haaland",
-            "gws": 12
+            "gws": 13
           },
           {
             "id": 8,
@@ -3259,6 +3259,11 @@
           {
             "id": 40,
             "name": "Rogers",
+            "gws": 10
+          },
+          {
+            "id": 154,
+            "name": "Palmer",
             "gws": 9
           },
           {
@@ -3267,23 +3272,23 @@
             "gws": 8
           },
           {
-            "id": 154,
-            "name": "Palmer",
-            "gws": 8
-          },
-          {
             "id": 31,
             "name": "Konsa",
-            "gws": 7
+            "gws": 8
           },
           {
             "id": 112,
             "name": "Van Hecke",
-            "gws": 7
+            "gws": 8
           },
           {
             "id": 165,
             "name": "João Pedro",
+            "gws": 6
+          },
+          {
+            "id": 496,
+            "name": "Kinsky",
             "gws": 6
           },
           {
@@ -3297,29 +3302,24 @@
             "gws": 5
           },
           {
-            "id": 496,
-            "name": "Kinsky",
-            "gws": 5
-          },
-          {
             "id": 124,
             "name": "Groß",
             "gws": 5
           },
           {
-            "id": 109,
-            "name": "Verbruggen",
-            "gws": 4
+            "id": 566,
+            "name": "Silva",
+            "gws": 5
           },
           {
-            "id": 173,
-            "name": "Thomas",
-            "gws": 4
+            "id": 68,
+            "name": "Tavernier",
+            "gws": 5
           },
           {
-            "id": 115,
-            "name": "De Cuyper",
-            "gws": 4
+            "id": 166,
+            "name": "N.Jackson",
+            "gws": 5
           }
         ],
         "top_captains": [
@@ -3365,7 +3365,8 @@
           "9": 75,
           "10": 67,
           "11": 48,
-          "12": 65
+          "12": 65,
+          "13": 0
         },
         "cap_history": [
           {
@@ -3439,6 +3440,12 @@
             "player_id": 346,
             "player": "Calvert-Lewin",
             "gw_total": 65
+          },
+          {
+            "gw": 13,
+            "player_id": 366,
+            "player": "Wirtz",
+            "gw_total": 0
           }
         ],
         "best_gw": [
@@ -3446,12 +3453,12 @@
           89
         ],
         "worst_gw": [
-          5,
-          41
+          13,
+          0
         ],
         "bench_points": 140,
         "hits_cost": 4,
-        "transfers": 11
+        "transfers": 12
       }
     }
   },
@@ -4642,19 +4649,19 @@
       "web_name": "Pinnock",
       "team": 7,
       "element_type": 2,
-      "total_points": 32
+      "total_points": 38
     },
     "104": {
       "web_name": "Onyeka",
       "team": 7,
       "element_type": 3,
-      "total_points": 15
+      "total_points": 16
     },
     "110": {
       "web_name": "Rushworth",
       "team": 7,
       "element_type": 1,
-      "total_points": 30
+      "total_points": 36
     },
     "171": {
       "web_name": "Dovin",
@@ -4672,7 +4679,7 @@
       "web_name": "Thomas",
       "team": 7,
       "element_type": 2,
-      "total_points": 36
+      "total_points": 44
     },
     "174": {
       "web_name": "Kitching",
@@ -4684,7 +4691,7 @@
       "web_name": "van Ewijk",
       "team": 7,
       "element_type": 2,
-      "total_points": 22
+      "total_points": 30
     },
     "176": {
       "web_name": "Dasilva",
@@ -4732,25 +4739,25 @@
       "web_name": "Rudoni",
       "team": 7,
       "element_type": 3,
-      "total_points": 51
+      "total_points": 61
     },
     "184": {
       "web_name": "Grimes",
       "team": 7,
       "element_type": 3,
-      "total_points": 21
+      "total_points": 24
     },
     "185": {
       "web_name": "Sakamoto",
       "team": 7,
       "element_type": 3,
-      "total_points": 23
+      "total_points": 26
     },
     "186": {
       "web_name": "Mason-Clark",
       "team": 7,
       "element_type": 3,
-      "total_points": 10
+      "total_points": 11
     },
     "187": {
       "web_name": "Eccles",
@@ -4762,7 +4769,7 @@
       "web_name": "Torp",
       "team": 7,
       "element_type": 3,
-      "total_points": 15
+      "total_points": 18
     },
     "189": {
       "web_name": "Shepherd",
@@ -4798,7 +4805,7 @@
       "web_name": "Thomas-Asante",
       "team": 7,
       "element_type": 4,
-      "total_points": 28
+      "total_points": 41
     },
     "195": {
       "web_name": "Simms",
@@ -4834,13 +4841,13 @@
       "web_name": "Hamer",
       "team": 7,
       "element_type": 3,
-      "total_points": 9
+      "total_points": 10
     },
     "599": {
       "web_name": "Cherif",
       "team": 7,
       "element_type": 4,
-      "total_points": 21
+      "total_points": 22
     },
     "623": {
       "web_name": "Bentley",
@@ -4852,13 +4859,13 @@
       "web_name": "Gboho",
       "team": 7,
       "element_type": 3,
-      "total_points": 13
+      "total_points": 16
     },
     "656": {
       "web_name": "Mfuni",
       "team": 7,
       "element_type": 2,
-      "total_points": 25
+      "total_points": 34
     },
     "42": {
       "web_name": "Guessand",
@@ -5662,19 +5669,19 @@
       "web_name": "Diop",
       "team": 12,
       "element_type": 2,
-      "total_points": 22
+      "total_points": 25
     },
     "267": {
       "web_name": "Lukić",
       "team": 12,
       "element_type": 3,
-      "total_points": 22
+      "total_points": 24
     },
     "300": {
       "web_name": "Walton",
       "team": 12,
       "element_type": 1,
-      "total_points": 18
+      "total_points": 21
     },
     "301": {
       "web_name": "Palmer",
@@ -5698,13 +5705,13 @@
       "web_name": "O'Shea",
       "team": 12,
       "element_type": 2,
-      "total_points": 34
+      "total_points": 37
     },
     "305": {
       "web_name": "Davis",
       "team": 12,
       "element_type": 2,
-      "total_points": 38
+      "total_points": 39
     },
     "306": {
       "web_name": "Greaves",
@@ -5734,7 +5741,7 @@
       "web_name": "Matusiwa",
       "team": 12,
       "element_type": 3,
-      "total_points": 6
+      "total_points": 7
     },
     "311": {
       "web_name": "Burns",
@@ -5764,13 +5771,13 @@
       "web_name": "Fatawu",
       "team": 12,
       "element_type": 3,
-      "total_points": 20
+      "total_points": 21
     },
     "316": {
       "web_name": "Emersonn",
       "team": 12,
       "element_type": 4,
-      "total_points": 40
+      "total_points": 42
     },
     "317": {
       "web_name": "Hirst",
@@ -5782,7 +5789,7 @@
       "web_name": "Philogene",
       "team": 12,
       "element_type": 3,
-      "total_points": 10
+      "total_points": 11
     },
     "319": {
       "web_name": "Szmodics",
@@ -5794,7 +5801,7 @@
       "web_name": "Akpom",
       "team": 12,
       "element_type": 4,
-      "total_points": 12
+      "total_points": 13
     },
     "321": {
       "web_name": "Walle Egeli",
@@ -5842,19 +5849,19 @@
       "web_name": "Florentino",
       "team": 12,
       "element_type": 3,
-      "total_points": 22
+      "total_points": 23
     },
     "591": {
       "web_name": "Enciso",
       "team": 12,
       "element_type": 3,
-      "total_points": 46
+      "total_points": 48
     },
     "592": {
       "web_name": "Ouattara",
       "team": 12,
       "element_type": 2,
-      "total_points": 30
+      "total_points": 34
     },
     "602": {
       "web_name": "Humphreys",
@@ -5866,13 +5873,13 @@
       "web_name": "Palacios",
       "team": 12,
       "element_type": 3,
-      "total_points": 32
+      "total_points": 34
     },
     "640": {
       "web_name": "Flemming",
       "team": 12,
       "element_type": 4,
-      "total_points": 17
+      "total_points": 18
     },
     "260": {
       "web_name": "Wilson",
