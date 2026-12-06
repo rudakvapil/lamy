@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T14:01:09.370904+00:00",
+    "updated_at": "2026-12-06T22:07:12.541514+00:00",
     "current_gw": 14,
     "season": "2026/27",
     "league_id": 199256,
@@ -1605,7 +1605,7 @@
         "name": "Calafiori",
         "appearances": 83,
         "pos": 2,
-        "total_points": 58
+        "total_points": 60
       },
       {
         "id": 40,
@@ -1619,7 +1619,7 @@
         "name": "Kinsky",
         "appearances": 69,
         "pos": 1,
-        "total_points": 56
+        "total_points": 59
       },
       {
         "id": 124,
@@ -1647,7 +1647,7 @@
         "name": "Konsa",
         "appearances": 44,
         "pos": 2,
-        "total_points": 59
+        "total_points": 62
       },
       {
         "id": 166,
@@ -1703,7 +1703,7 @@
         "name": "Van Hecke",
         "appearances": 25,
         "pos": 2,
-        "total_points": 70
+        "total_points": 72
       },
       {
         "id": 426,
@@ -1736,11 +1736,28 @@
     ],
     "differentials": [
       {
+        "id": 4,
+        "name": "Gabriel",
+        "total_points": 80,
+        "owners": [
+          "Martin Holub"
+        ]
+      },
+      {
         "id": 109,
         "name": "Verbruggen",
         "total_points": 80,
         "owners": [
           "Marek Palán"
+        ]
+      },
+      {
+        "id": 112,
+        "name": "Van Hecke",
+        "total_points": 72,
+        "owners": [
+          "Michal Krautwurm",
+          "Martin Holub"
         ]
       },
       {
@@ -1753,29 +1770,20 @@
         ]
       },
       {
+        "id": 249,
+        "name": "Barry",
+        "total_points": 72,
+        "owners": [
+          "Marek Palán"
+        ]
+      },
+      {
         "id": 334,
         "name": "Muharemović",
         "total_points": 71,
         "owners": [
           "Lukáš Kapinus",
           "Rudolf Kvapil"
-        ]
-      },
-      {
-        "id": 112,
-        "name": "Van Hecke",
-        "total_points": 70,
-        "owners": [
-          "Michal Krautwurm",
-          "Martin Holub"
-        ]
-      },
-      {
-        "id": 4,
-        "name": "Gabriel",
-        "total_points": 70,
-        "owners": [
-          "Martin Holub"
         ]
       },
       {
@@ -1792,6 +1800,14 @@
         "total_points": 69,
         "owners": [
           "Lukáš Kapinus",
+          "Marek Palán"
+        ]
+      },
+      {
+        "id": 236,
+        "name": "Dewsbury-Hall",
+        "total_points": 69,
+        "owners": [
           "Marek Palán"
         ]
       },
@@ -1813,25 +1829,9 @@
         ]
       },
       {
-        "id": 249,
-        "name": "Barry",
-        "total_points": 64,
-        "owners": [
-          "Marek Palán"
-        ]
-      },
-      {
         "id": 449,
         "name": "Hall",
-        "total_points": 60,
-        "owners": [
-          "Marek Palán"
-        ]
-      },
-      {
-        "id": 236,
-        "name": "Dewsbury-Hall",
-        "total_points": 59,
+        "total_points": 62,
         "owners": [
           "Marek Palán"
         ]
@@ -1999,7 +1999,7 @@
           "11": 30,
           "12": 60,
           "13": 57,
-          "14": 25
+          "14": 45
         },
         "cap_history": [
           {
@@ -2084,7 +2084,7 @@
             "gw": 14,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 25
+            "gw_total": 45
           }
         ],
         "best_gw": [
@@ -2092,8 +2092,8 @@
           89
         ],
         "worst_gw": [
-          14,
-          25
+          11,
+          30
         ],
         "bench_points": 103,
         "hits_cost": 36,
@@ -2218,7 +2218,7 @@
           "11": 33,
           "12": 49,
           "13": 54,
-          "14": 34
+          "14": 45
         },
         "cap_history": [
           {
@@ -2303,7 +2303,7 @@
             "gw": 14,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 34
+            "gw_total": 45
           }
         ],
         "best_gw": [
@@ -2440,7 +2440,7 @@
           "11": 56,
           "12": 56,
           "13": 53,
-          "14": 37
+          "14": 39
         },
         "cap_history": [
           {
@@ -2525,7 +2525,7 @@
             "gw": 14,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 37
+            "gw_total": 39
           }
         ],
         "best_gw": [
@@ -2534,9 +2534,9 @@
         ],
         "worst_gw": [
           14,
-          37
+          39
         ],
-        "bench_points": 122,
+        "bench_points": 138,
         "hits_cost": 4,
         "transfers": 10
       },
@@ -2659,7 +2659,7 @@
           "11": 45,
           "12": 56,
           "13": 62,
-          "14": 29
+          "14": 36
         },
         "cap_history": [
           {
@@ -2744,7 +2744,7 @@
             "gw": 14,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 29
+            "gw_total": 36
           }
         ],
         "best_gw": [
@@ -2753,9 +2753,9 @@
         ],
         "worst_gw": [
           14,
-          29
+          36
         ],
-        "bench_points": 95,
+        "bench_points": 100,
         "hits_cost": 8,
         "transfers": 13
       },
@@ -2878,7 +2878,7 @@
           "11": 55,
           "12": 55,
           "13": 46,
-          "14": 35
+          "14": 39
         },
         "cap_history": [
           {
@@ -2963,7 +2963,7 @@
             "gw": 14,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 35
+            "gw_total": 39
           }
         ],
         "best_gw": [
@@ -2972,9 +2972,9 @@
         ],
         "worst_gw": [
           14,
-          35
+          39
         ],
-        "bench_points": 151,
+        "bench_points": 158,
         "hits_cost": 0,
         "transfers": 11
       },
@@ -3101,7 +3101,7 @@
           "11": 36,
           "12": 56,
           "13": 48,
-          "14": 37
+          "14": 62
         },
         "cap_history": [
           {
@@ -3186,7 +3186,7 @@
             "gw": 14,
             "player_id": 166,
             "player": "N.Jackson",
-            "gw_total": 37
+            "gw_total": 62
           }
         ],
         "best_gw": [
@@ -3319,7 +3319,7 @@
           "11": 39,
           "12": 57,
           "13": 52,
-          "14": 25
+          "14": 35
         },
         "cap_history": [
           {
@@ -3404,7 +3404,7 @@
             "gw": 14,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 25
+            "gw_total": 35
           }
         ],
         "best_gw": [
@@ -3413,7 +3413,7 @@
         ],
         "worst_gw": [
           14,
-          25
+          35
         ],
         "bench_points": 139,
         "hits_cost": 0,
@@ -3543,7 +3543,7 @@
           "11": 48,
           "12": 65,
           "13": 54,
-          "14": 61
+          "14": 63
         },
         "cap_history": [
           {
@@ -3628,7 +3628,7 @@
             "gw": 14,
             "player_id": 346,
             "player": "Calvert-Lewin",
-            "gw_total": 61
+            "gw_total": 63
           }
         ],
         "best_gw": [
@@ -3639,7 +3639,7 @@
           5,
           41
         ],
-        "bench_points": 159,
+        "bench_points": 161,
         "hits_cost": 4,
         "transfers": 12
       }
@@ -3650,7 +3650,7 @@
       "web_name": "Raya",
       "team": 1,
       "element_type": 1,
-      "total_points": 65
+      "total_points": 68
     },
     "2": {
       "web_name": "Arrizabalaga",
@@ -3668,13 +3668,13 @@
       "web_name": "Gabriel",
       "team": 1,
       "element_type": 2,
-      "total_points": 70
+      "total_points": 80
     },
     "5": {
       "web_name": "J.Timber",
       "team": 1,
       "element_type": 2,
-      "total_points": 22
+      "total_points": 24
     },
     "6": {
       "web_name": "Saliba",
@@ -3686,19 +3686,19 @@
       "web_name": "Lewis-Skelly",
       "team": 1,
       "element_type": 3,
-      "total_points": 16
+      "total_points": 17
     },
     "8": {
       "web_name": "Calafiori",
       "team": 1,
       "element_type": 2,
-      "total_points": 58
+      "total_points": 60
     },
     "9": {
       "web_name": "Hincapie",
       "team": 1,
       "element_type": 2,
-      "total_points": 8
+      "total_points": 9
     },
     "10": {
       "web_name": "White",
@@ -3722,31 +3722,31 @@
       "web_name": "Rice",
       "team": 1,
       "element_type": 3,
-      "total_points": 54
+      "total_points": 61
     },
     "14": {
       "web_name": "Eze",
       "team": 1,
       "element_type": 3,
-      "total_points": 31
+      "total_points": 33
     },
     "15": {
       "web_name": "Ødegaard",
       "team": 1,
       "element_type": 3,
-      "total_points": 58
+      "total_points": 60
     },
     "16": {
       "web_name": "Madueke",
       "team": 1,
       "element_type": 3,
-      "total_points": 35
+      "total_points": 37
     },
     "17": {
       "web_name": "Merino",
       "team": 1,
       "element_type": 3,
-      "total_points": 18
+      "total_points": 19
     },
     "18": {
       "web_name": "Martinelli",
@@ -3764,7 +3764,7 @@
       "web_name": "Dowman",
       "team": 1,
       "element_type": 3,
-      "total_points": 3
+      "total_points": 4
     },
     "22": {
       "web_name": "Nwaneri",
@@ -3788,13 +3788,13 @@
       "web_name": "Gyökeres",
       "team": 1,
       "element_type": 4,
-      "total_points": 14
+      "total_points": 15
     },
     "26": {
       "web_name": "Havertz",
       "team": 1,
       "element_type": 4,
-      "total_points": 49
+      "total_points": 51
     },
     "27": {
       "web_name": "G.Jesus",
@@ -3806,13 +3806,13 @@
       "web_name": "Konsa",
       "team": 1,
       "element_type": 2,
-      "total_points": 59
+      "total_points": 62
     },
     "452": {
       "web_name": "Bruno G.",
       "team": 1,
       "element_type": 3,
-      "total_points": 35
+      "total_points": 37
     },
     "557": {
       "web_name": "Tzolis",
@@ -5282,7 +5282,7 @@
       "web_name": "Pickford",
       "team": 9,
       "element_type": 1,
-      "total_points": 43
+      "total_points": 45
     },
     "227": {
       "web_name": "Travers",
@@ -5306,13 +5306,13 @@
       "web_name": "Branthwaite",
       "team": 9,
       "element_type": 2,
-      "total_points": 52
+      "total_points": 58
     },
     "231": {
       "web_name": "Keane",
       "team": 9,
       "element_type": 2,
-      "total_points": 7
+      "total_points": 8
     },
     "232": {
       "web_name": "O'Brien",
@@ -5324,7 +5324,7 @@
       "web_name": "Mykolenko",
       "team": 9,
       "element_type": 2,
-      "total_points": 47
+      "total_points": 48
     },
     "234": {
       "web_name": "Patterson",
@@ -5342,25 +5342,25 @@
       "web_name": "Dewsbury-Hall",
       "team": 9,
       "element_type": 3,
-      "total_points": 59
+      "total_points": 69
     },
     "238": {
       "web_name": "Grealish",
       "team": 9,
       "element_type": 3,
-      "total_points": 16
+      "total_points": 18
     },
     "239": {
       "web_name": "Garner",
       "team": 9,
       "element_type": 3,
-      "total_points": 34
+      "total_points": 38
     },
     "242": {
       "web_name": "George",
       "team": 9,
       "element_type": 3,
-      "total_points": 33
+      "total_points": 34
     },
     "243": {
       "web_name": "Alcaraz",
@@ -5372,25 +5372,25 @@
       "web_name": "Armstrong",
       "team": 9,
       "element_type": 3,
-      "total_points": 32
+      "total_points": 33
     },
     "245": {
       "web_name": "Dibling",
       "team": 9,
       "element_type": 3,
-      "total_points": 7
+      "total_points": 11
     },
     "246": {
       "web_name": "Röhl",
       "team": 9,
       "element_type": 3,
-      "total_points": 20
+      "total_points": 22
     },
     "247": {
       "web_name": "Hackney",
       "team": 9,
       "element_type": 3,
-      "total_points": 21
+      "total_points": 23
     },
     "248": {
       "web_name": "Beto",
@@ -5402,7 +5402,7 @@
       "web_name": "Barry",
       "team": 9,
       "element_type": 4,
-      "total_points": 64
+      "total_points": 72
     },
     "649": {
       "web_name": "Maitland-Niles",
@@ -5426,7 +5426,7 @@
       "web_name": "Leno",
       "team": 10,
       "element_type": 1,
-      "total_points": 44
+      "total_points": 46
     },
     "251": {
       "web_name": "Lecomte",
@@ -5450,7 +5450,7 @@
       "web_name": "Robinson",
       "team": 10,
       "element_type": 2,
-      "total_points": 41
+      "total_points": 42
     },
     "255": {
       "web_name": "J.Cuenca",
@@ -5462,7 +5462,7 @@
       "web_name": "Tete",
       "team": 10,
       "element_type": 2,
-      "total_points": 15
+      "total_points": 22
     },
     "257": {
       "web_name": "Bassey",
@@ -5474,13 +5474,13 @@
       "web_name": "Castagne",
       "team": 10,
       "element_type": 2,
-      "total_points": 45
+      "total_points": 46
     },
     "261": {
       "web_name": "Iwobi",
       "team": 10,
       "element_type": 3,
-      "total_points": 45
+      "total_points": 46
     },
     "262": {
       "web_name": "Smith Rowe",
@@ -5492,7 +5492,7 @@
       "web_name": "Kevin",
       "team": 10,
       "element_type": 3,
-      "total_points": 5
+      "total_points": 7
     },
     "264": {
       "web_name": "Bobb",
@@ -5504,25 +5504,25 @@
       "web_name": "Berge",
       "team": 10,
       "element_type": 3,
-      "total_points": 33
+      "total_points": 35
     },
     "266": {
       "web_name": "Cairney",
       "team": 10,
       "element_type": 3,
-      "total_points": 5
+      "total_points": 6
     },
     "268": {
       "web_name": "King",
       "team": 10,
       "element_type": 3,
-      "total_points": 49
+      "total_points": 50
     },
     "269": {
       "web_name": "Sessegnon",
       "team": 10,
       "element_type": 2,
-      "total_points": 13
+      "total_points": 14
     },
     "270": {
       "web_name": "Reed",
@@ -5534,7 +5534,7 @@
       "web_name": "Muniz",
       "team": 10,
       "element_type": 4,
-      "total_points": 36
+      "total_points": 40
     },
     "272": {
       "web_name": "Kusi-Asare",
@@ -5552,13 +5552,13 @@
       "web_name": "Palacios",
       "team": 10,
       "element_type": 3,
-      "total_points": 22
+      "total_points": 23
     },
     "580": {
       "web_name": "Charles",
       "team": 10,
       "element_type": 3,
-      "total_points": 34
+      "total_points": 41
     },
     "610": {
       "web_name": "De Fougerolles",
@@ -5576,7 +5576,7 @@
       "web_name": "Larsson",
       "team": 10,
       "element_type": 3,
-      "total_points": 11
+      "total_points": 17
     },
     "636": {
       "web_name": "Ángel",
@@ -5588,7 +5588,7 @@
       "web_name": "Affengruber",
       "team": 10,
       "element_type": 2,
-      "total_points": 38
+      "total_points": 39
     },
     "674": {
       "web_name": "Kaiser",
@@ -6884,7 +6884,7 @@
       "web_name": "N.Gonzalez",
       "team": 17,
       "element_type": 3,
-      "total_points": 25
+      "total_points": 26
     },
     "442": {
       "web_name": "Pope",
@@ -6908,7 +6908,7 @@
       "web_name": "Thiaw",
       "team": 17,
       "element_type": 2,
-      "total_points": 38
+      "total_points": 40
     },
     "446": {
       "web_name": "Schär",
@@ -6926,19 +6926,19 @@
       "web_name": "Burn",
       "team": 17,
       "element_type": 2,
-      "total_points": 25
+      "total_points": 26
     },
     "449": {
       "web_name": "Hall",
       "team": 17,
       "element_type": 2,
-      "total_points": 60
+      "total_points": 62
     },
     "450": {
       "web_name": "Livramento",
       "team": 17,
       "element_type": 2,
-      "total_points": 13
+      "total_points": 14
     },
     "451": {
       "web_name": "A.Murphy",
@@ -6950,43 +6950,43 @@
       "web_name": "Barnes",
       "team": 17,
       "element_type": 3,
-      "total_points": 75
+      "total_points": 77
     },
     "454": {
       "web_name": "Elanga",
       "team": 17,
       "element_type": 3,
-      "total_points": 32
+      "total_points": 34
     },
     "456": {
       "web_name": "J.Ramsey",
       "team": 17,
       "element_type": 3,
-      "total_points": 13
+      "total_points": 15
     },
     "457": {
       "web_name": "J.Murphy",
       "team": 17,
       "element_type": 3,
-      "total_points": 24
+      "total_points": 25
     },
     "458": {
       "web_name": "Joelinton",
       "team": 17,
       "element_type": 3,
-      "total_points": 6
+      "total_points": 7
     },
     "459": {
       "web_name": "L.Miley",
       "team": 17,
       "element_type": 3,
-      "total_points": 24
+      "total_points": 26
     },
     "460": {
       "web_name": "Willock",
       "team": 17,
       "element_type": 3,
-      "total_points": 44
+      "total_points": 46
     },
     "461": {
       "web_name": "Touré",
@@ -7016,7 +7016,7 @@
       "web_name": "Osula",
       "team": 17,
       "element_type": 4,
-      "total_points": 26
+      "total_points": 28
     },
     "466": {
       "web_name": "Neave",
@@ -7034,13 +7034,13 @@
       "web_name": "Horníček",
       "team": 17,
       "element_type": 1,
-      "total_points": 44
+      "total_points": 46
     },
     "593": {
       "web_name": "Dedić",
       "team": 17,
       "element_type": 2,
-      "total_points": 32
+      "total_points": 30
     },
     "609": {
       "web_name": "Shahar",
@@ -7052,7 +7052,7 @@
       "web_name": "Fernandez-Pardo",
       "team": 17,
       "element_type": 4,
-      "total_points": 8
+      "total_points": 9
     },
     "659": {
       "web_name": "Miley",
@@ -7274,7 +7274,7 @@
       "web_name": "Van Hecke",
       "team": 19,
       "element_type": 2,
-      "total_points": 70
+      "total_points": 72
     },
     "147": {
       "web_name": "Tosin",
@@ -7286,7 +7286,7 @@
       "web_name": "Marmoush",
       "team": 19,
       "element_type": 4,
-      "total_points": 32
+      "total_points": 33
     },
     "403": {
       "web_name": "Sávio",
@@ -7298,7 +7298,7 @@
       "web_name": "Tonali",
       "team": 19,
       "element_type": 3,
-      "total_points": 41
+      "total_points": 42
     },
     "494": {
       "web_name": "Vicario",
@@ -7316,7 +7316,7 @@
       "web_name": "Kinsky",
       "team": 19,
       "element_type": 1,
-      "total_points": 56
+      "total_points": 59
     },
     "497": {
       "web_name": "Dubravka",
@@ -7334,7 +7334,7 @@
       "web_name": "Pedro Porro",
       "team": 19,
       "element_type": 2,
-      "total_points": 28
+      "total_points": 30
     },
     "500": {
       "web_name": "Romero",
@@ -7346,13 +7346,13 @@
       "web_name": "Robertson",
       "team": 19,
       "element_type": 2,
-      "total_points": 51
+      "total_points": 56
     },
     "503": {
       "web_name": "Van de Ven",
       "team": 19,
       "element_type": 2,
-      "total_points": 38
+      "total_points": 40
     },
     "505": {
       "web_name": "Spence",
@@ -7400,7 +7400,7 @@
       "web_name": "Kudus",
       "team": 19,
       "element_type": 3,
-      "total_points": 34
+      "total_points": 44
     },
     "513": {
       "web_name": "Xavi",
@@ -7418,13 +7418,13 @@
       "web_name": "Maddison",
       "team": 19,
       "element_type": 3,
-      "total_points": 32
+      "total_points": 34
     },
     "516": {
       "web_name": "Bentancur",
       "team": 19,
       "element_type": 3,
-      "total_points": 16
+      "total_points": 20
     },
     "517": {
       "web_name": "Odobert",
@@ -7448,19 +7448,19 @@
       "web_name": "Bergvall",
       "team": 19,
       "element_type": 3,
-      "total_points": 14
+      "total_points": 15
     },
     "521": {
       "web_name": "Kulusevski",
       "team": 19,
       "element_type": 3,
-      "total_points": 6
+      "total_points": 7
     },
     "522": {
       "web_name": "Gray",
       "team": 19,
       "element_type": 3,
-      "total_points": 34
+      "total_points": 35
     },
     "523": {
       "web_name": "Moore",
@@ -7484,7 +7484,7 @@
       "web_name": "Solanke",
       "team": 19,
       "element_type": 4,
-      "total_points": 31
+      "total_points": 33
     },
     "527": {
       "web_name": "Richarlison",
@@ -7508,7 +7508,7 @@
       "web_name": "Williams-Barnett",
       "team": 19,
       "element_type": 3,
-      "total_points": 18
+      "total_points": 20
     },
     "671": {
       "web_name": "Gunter",
@@ -7520,13 +7520,13 @@
       "web_name": "Danso",
       "team": 20,
       "element_type": 2,
-      "total_points": 4
+      "total_points": 11
     },
     "529": {
       "web_name": "Roefs",
       "team": 20,
       "element_type": 1,
-      "total_points": 47
+      "total_points": 56
     },
     "530": {
       "web_name": "Patterson",
@@ -7550,13 +7550,13 @@
       "web_name": "Mukiele",
       "team": 20,
       "element_type": 2,
-      "total_points": 42
+      "total_points": 50
     },
     "534": {
       "web_name": "Hume",
       "team": 20,
       "element_type": 2,
-      "total_points": 36
+      "total_points": 50
     },
     "535": {
       "web_name": "Alderete",
@@ -7568,7 +7568,7 @@
       "web_name": "Reinildo",
       "team": 20,
       "element_type": 2,
-      "total_points": 32
+      "total_points": 40
     },
     "537": {
       "web_name": "Seelt",
@@ -7586,7 +7586,7 @@
       "web_name": "O'Nien",
       "team": 20,
       "element_type": 2,
-      "total_points": 32
+      "total_points": 40
     },
     "540": {
       "web_name": "Masuaku",
@@ -7622,7 +7622,7 @@
       "web_name": "Sadiki",
       "team": 20,
       "element_type": 3,
-      "total_points": 33
+      "total_points": 38
     },
     "546": {
       "web_name": "Adingra",
@@ -7640,13 +7640,13 @@
       "web_name": "Rigg",
       "team": 20,
       "element_type": 3,
-      "total_points": 13
+      "total_points": 16
     },
     "549": {
       "web_name": "Talbi",
       "team": 20,
       "element_type": 3,
-      "total_points": 13
+      "total_points": 16
     },
     "550": {
       "web_name": "Jocelin.T",
@@ -7658,7 +7658,7 @@
       "web_name": "N.Angulo",
       "team": 20,
       "element_type": 3,
-      "total_points": 24
+      "total_points": 25
     },
     "552": {
       "web_name": "Brobbey",
@@ -7670,7 +7670,7 @@
       "web_name": "Isidor",
       "team": 20,
       "element_type": 4,
-      "total_points": 31
+      "total_points": 36
     },
     "612": {
       "web_name": "Methalie",
@@ -7682,7 +7682,7 @@
       "web_name": "Ahoka",
       "team": 20,
       "element_type": 3,
-      "total_points": 16
+      "total_points": 21
     },
     "646": {
       "web_name": "Fofana",
@@ -7700,7 +7700,7 @@
       "web_name": "Tutierov",
       "team": 20,
       "element_type": 3,
-      "total_points": 2
+      "total_points": 3
     },
     "673": {
       "web_name": "Browne",
