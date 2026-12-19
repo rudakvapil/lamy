@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T19:23:51.262437+00:00",
+    "updated_at": "2026-12-19T22:37:32.411659+00:00",
     "current_gw": 16,
     "season": "2026/27",
     "league_id": 199256,
@@ -2127,7 +2127,7 @@
           "13": 57,
           "14": 45,
           "15": 51,
-          "16": 0
+          "16": 67
         },
         "cap_history": [
           {
@@ -2224,7 +2224,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 67
           }
         ],
         "best_gw": [
@@ -2232,10 +2232,10 @@
           89
         ],
         "worst_gw": [
-          16,
-          0
+          11,
+          30
         ],
-        "bench_points": 113,
+        "bench_points": 116,
         "hits_cost": 40,
         "transfers": 24
       },
@@ -2361,7 +2361,7 @@
           "13": 54,
           "14": 45,
           "15": 67,
-          "16": 0
+          "16": 52
         },
         "cap_history": [
           {
@@ -2458,7 +2458,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 52
           }
         ],
         "best_gw": [
@@ -2466,10 +2466,10 @@
           111
         ],
         "worst_gw": [
-          16,
-          0
+          11,
+          33
         ],
-        "bench_points": 133,
+        "bench_points": 143,
         "hits_cost": 8,
         "transfers": 15
       },
@@ -2599,7 +2599,7 @@
           "13": 53,
           "14": 39,
           "15": 81,
-          "16": 0
+          "16": 64
         },
         "cap_history": [
           {
@@ -2696,7 +2696,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 64
           }
         ],
         "best_gw": [
@@ -2704,10 +2704,10 @@
           102
         ],
         "worst_gw": [
-          16,
-          0
+          14,
+          39
         ],
-        "bench_points": 138,
+        "bench_points": 145,
         "hits_cost": 4,
         "transfers": 12
       },
@@ -2832,7 +2832,7 @@
           "13": 62,
           "14": 36,
           "15": 74,
-          "16": 0
+          "16": 40
         },
         "cap_history": [
           {
@@ -2929,7 +2929,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 40
           }
         ],
         "best_gw": [
@@ -2937,10 +2937,10 @@
           96
         ],
         "worst_gw": [
-          16,
-          0
+          14,
+          36
         ],
-        "bench_points": 102,
+        "bench_points": 122,
         "hits_cost": 8,
         "transfers": 15
       },
@@ -3065,7 +3065,7 @@
           "13": 46,
           "14": 39,
           "15": 62,
-          "16": 0
+          "16": 44
         },
         "cap_history": [
           {
@@ -3162,7 +3162,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 44
           }
         ],
         "best_gw": [
@@ -3170,10 +3170,10 @@
           107
         ],
         "worst_gw": [
-          16,
-          0
+          14,
+          39
         ],
-        "bench_points": 167,
+        "bench_points": 192,
         "hits_cost": 0,
         "transfers": 11
       },
@@ -3302,7 +3302,7 @@
           "13": 48,
           "14": 62,
           "15": 86,
-          "16": 0
+          "16": 47
         },
         "cap_history": [
           {
@@ -3399,7 +3399,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 47
           }
         ],
         "best_gw": [
@@ -3407,10 +3407,10 @@
           86
         ],
         "worst_gw": [
-          16,
-          0
+          8,
+          35
         ],
-        "bench_points": 214,
+        "bench_points": 219,
         "hits_cost": 0,
         "transfers": 12
       },
@@ -3535,7 +3535,7 @@
           "13": 52,
           "14": 35,
           "15": 29,
-          "16": 0
+          "16": 47
         },
         "cap_history": [
           {
@@ -3632,7 +3632,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 0
+            "gw_total": 47
           }
         ],
         "best_gw": [
@@ -3640,10 +3640,10 @@
           89
         ],
         "worst_gw": [
-          16,
-          0
+          15,
+          29
         ],
-        "bench_points": 144,
+        "bench_points": 153,
         "hits_cost": 0,
         "transfers": 12
       },
@@ -3774,7 +3774,7 @@
           "13": 54,
           "14": 63,
           "15": 70,
-          "16": 0
+          "16": 49
         },
         "cap_history": [
           {
@@ -3871,7 +3871,7 @@
             "gw": 16,
             "player_id": 79,
             "player": "Evanilson",
-            "gw_total": 0
+            "gw_total": 49
           }
         ],
         "best_gw": [
@@ -3879,10 +3879,10 @@
           89
         ],
         "worst_gw": [
-          16,
-          0
+          5,
+          41
         ],
-        "bench_points": 171,
+        "bench_points": 185,
         "hits_cost": 4,
         "transfers": 14
       }
@@ -4385,7 +4385,7 @@
       "web_name": "Adams",
       "team": 3,
       "element_type": 3,
-      "total_points": 45
+      "total_points": 47
     },
     "74": {
       "web_name": "Brooks",
@@ -6509,7 +6509,7 @@
       "web_name": "A.Becker",
       "team": 14,
       "element_type": 1,
-      "total_points": 65
+      "total_points": 66
     },
     "351": {
       "web_name": "Mamardashvili",
@@ -6677,7 +6677,7 @@
       "web_name": "McConnell",
       "team": 14,
       "element_type": 3,
-      "total_points": 1
+      "total_points": 2
     },
     "379": {
       "web_name": "Isak",
