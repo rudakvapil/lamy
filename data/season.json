@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-20T18:00:37.838200+00:00",
+    "updated_at": "2026-12-20T21:09:54.031879+00:00",
     "current_gw": 16,
     "season": "2026/27",
     "league_id": 199256,
@@ -2127,7 +2127,7 @@
           "13": 57,
           "14": 45,
           "15": 51,
-          "16": 67
+          "16": 81
         },
         "cap_history": [
           {
@@ -2224,7 +2224,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 67
+            "gw_total": 81
           }
         ],
         "best_gw": [
@@ -2235,7 +2235,7 @@
           11,
           30
         ],
-        "bench_points": 116,
+        "bench_points": 127,
         "hits_cost": 40,
         "transfers": 24
       },
@@ -2361,7 +2361,7 @@
           "13": 54,
           "14": 45,
           "15": 67,
-          "16": 52
+          "16": 88
         },
         "cap_history": [
           {
@@ -2458,7 +2458,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 52
+            "gw_total": 88
           }
         ],
         "best_gw": [
@@ -2469,7 +2469,7 @@
           11,
           33
         ],
-        "bench_points": 143,
+        "bench_points": 144,
         "hits_cost": 8,
         "transfers": 15
       },
@@ -2599,7 +2599,7 @@
           "13": 53,
           "14": 39,
           "15": 81,
-          "16": 64
+          "16": 89
         },
         "cap_history": [
           {
@@ -2696,7 +2696,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 64
+            "gw_total": 89
           }
         ],
         "best_gw": [
@@ -2707,7 +2707,7 @@
           14,
           39
         ],
-        "bench_points": 145,
+        "bench_points": 147,
         "hits_cost": 4,
         "transfers": 12
       },
@@ -2832,7 +2832,7 @@
           "13": 62,
           "14": 36,
           "15": 74,
-          "16": 40
+          "16": 65
         },
         "cap_history": [
           {
@@ -2929,7 +2929,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 40
+            "gw_total": 65
           }
         ],
         "best_gw": [
@@ -2940,7 +2940,7 @@
           14,
           36
         ],
-        "bench_points": 122,
+        "bench_points": 123,
         "hits_cost": 8,
         "transfers": 15
       },
@@ -3065,7 +3065,7 @@
           "13": 46,
           "14": 39,
           "15": 62,
-          "16": 44
+          "16": 68
         },
         "cap_history": [
           {
@@ -3162,7 +3162,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 44
+            "gw_total": 68
           }
         ],
         "best_gw": [
@@ -3302,7 +3302,7 @@
           "13": 48,
           "14": 62,
           "15": 86,
-          "16": 47
+          "16": 79
         },
         "cap_history": [
           {
@@ -3399,7 +3399,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 47
+            "gw_total": 79
           }
         ],
         "best_gw": [
@@ -3410,7 +3410,7 @@
           8,
           35
         ],
-        "bench_points": 219,
+        "bench_points": 223,
         "hits_cost": 0,
         "transfers": 12
       },
@@ -3535,7 +3535,7 @@
           "13": 52,
           "14": 35,
           "15": 29,
-          "16": 47
+          "16": 77
         },
         "cap_history": [
           {
@@ -3632,7 +3632,7 @@
             "gw": 16,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 47
+            "gw_total": 77
           }
         ],
         "best_gw": [
@@ -3774,7 +3774,7 @@
           "13": 54,
           "14": 63,
           "15": 70,
-          "16": 49
+          "16": 79
         },
         "cap_history": [
           {
@@ -3871,7 +3871,7 @@
             "gw": 16,
             "player_id": 79,
             "player": "Evanilson",
-            "gw_total": 49
+            "gw_total": 79
           }
         ],
         "best_gw": [
@@ -3917,7 +3917,7 @@
       "web_name": "J.Timber",
       "team": 1,
       "element_type": 2,
-      "total_points": 24
+      "total_points": 25
     },
     "6": {
       "web_name": "Saliba",
@@ -3965,13 +3965,13 @@
       "web_name": "Rice",
       "team": 1,
       "element_type": 3,
-      "total_points": 65
+      "total_points": 67
     },
     "14": {
       "web_name": "Eze",
       "team": 1,
       "element_type": 3,
-      "total_points": 34
+      "total_points": 35
     },
     "15": {
       "web_name": "Ødegaard",
@@ -3989,7 +3989,7 @@
       "web_name": "Merino",
       "team": 1,
       "element_type": 3,
-      "total_points": 19
+      "total_points": 20
     },
     "18": {
       "web_name": "Martinelli",
@@ -4001,7 +4001,7 @@
       "web_name": "Zubimendi",
       "team": 1,
       "element_type": 3,
-      "total_points": 7
+      "total_points": 8
     },
     "20": {
       "web_name": "Dowman",
@@ -5509,6 +5509,12 @@
       "element_type": 3,
       "total_points": 41
     },
+    "686": {
+      "web_name": "Benetton",
+      "team": 8,
+      "element_type": 1,
+      "total_points": 0
+    },
     "21": {
       "web_name": "Nørgaard",
       "team": 9,
@@ -6989,7 +6995,7 @@
       "web_name": "Dalot",
       "team": 16,
       "element_type": 2,
-      "total_points": 24
+      "total_points": 26
     },
     "418": {
       "web_name": "Maguire",
@@ -7019,7 +7025,7 @@
       "web_name": "Mazraoui",
       "team": 16,
       "element_type": 2,
-      "total_points": 11
+      "total_points": 10
     },
     "423": {
       "web_name": "Shaw",
@@ -7055,13 +7061,13 @@
       "web_name": "Cunha",
       "team": 16,
       "element_type": 3,
-      "total_points": 62
+      "total_points": 63
     },
     "429": {
       "web_name": "Rashford",
       "team": 16,
       "element_type": 3,
-      "total_points": 20
+      "total_points": 19
     },
     "430": {
       "web_name": "Mount",
@@ -7097,7 +7103,7 @@
       "web_name": "Lacey",
       "team": 16,
       "element_type": 3,
-      "total_points": 5
+      "total_points": 6
     },
     "436": {
       "web_name": "Collyer",
@@ -7127,7 +7133,7 @@
       "web_name": "Zirkzee",
       "team": 16,
       "element_type": 4,
-      "total_points": 17
+      "total_points": 18
     },
     "441": {
       "web_name": "Obi",
@@ -7137,6 +7143,12 @@
     },
     "683": {
       "web_name": "Armer",
+      "team": 16,
+      "element_type": 2,
+      "total_points": 0
+    },
+    "684": {
+      "web_name": "Munro",
       "team": 16,
       "element_type": 2,
       "total_points": 0
@@ -7445,7 +7457,7 @@
       "web_name": "Gibbs-White",
       "team": 18,
       "element_type": 3,
-      "total_points": 70
+      "total_points": 69
     },
     "482": {
       "web_name": "Hudson-Odoi",
@@ -7517,7 +7529,7 @@
       "web_name": "Schlager",
       "team": 18,
       "element_type": 3,
-      "total_points": 50
+      "total_points": 52
     },
     "581": {
       "web_name": "Diomande",
@@ -7985,6 +7997,12 @@
       "web_name": "Jones",
       "team": 20,
       "element_type": 2,
+      "total_points": 0
+    },
+    "685": {
+      "web_name": "Whittaker",
+      "team": 20,
+      "element_type": 3,
       "total_points": 0
     }
   }
