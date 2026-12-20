@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T22:37:32.411659+00:00",
+    "updated_at": "2026-12-20T01:30:15.498350+00:00",
     "current_gw": 16,
     "season": "2026/27",
     "league_id": 199256,
@@ -6059,7 +6059,7 @@
       "web_name": "Mendy",
       "team": 11,
       "element_type": 2,
-      "total_points": 62
+      "total_points": 64
     },
     "589": {
       "web_name": "Gourna-Douath",
@@ -7565,7 +7565,7 @@
       "web_name": "Tonali",
       "team": 19,
       "element_type": 3,
-      "total_points": 44
+      "total_points": 45
     },
     "494": {
       "web_name": "Vicario",
