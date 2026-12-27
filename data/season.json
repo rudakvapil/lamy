@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T23:11:13.301317+00:00",
+    "updated_at": "2026-12-27T03:01:40.536763+00:00",
     "current_gw": 17,
     "season": "2026/27",
     "league_id": 199256,
@@ -1825,7 +1825,7 @@
         "name": "Kinsky",
         "appearances": 75,
         "pos": 1,
-        "total_points": 70
+        "total_points": 71
       },
       {
         "id": 68,
@@ -4616,7 +4616,7 @@
       "web_name": "Ajer",
       "team": 4,
       "element_type": 2,
-      "total_points": 74
+      "total_points": 75
     },
     "88": {
       "web_name": "Kayode",
@@ -7730,7 +7730,7 @@
       "web_name": "Kinsky",
       "team": 19,
       "element_type": 1,
-      "total_points": 70
+      "total_points": 71
     },
     "497": {
       "web_name": "Dubravka",
@@ -7832,7 +7832,7 @@
       "web_name": "Maddison",
       "team": 19,
       "element_type": 3,
-      "total_points": 56
+      "total_points": 55
     },
     "516": {
       "web_name": "Bentancur",
