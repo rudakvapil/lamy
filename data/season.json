@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-28T08:56:10.109905+00:00",
+    "updated_at": "2026-12-28T19:33:20.350028+00:00",
     "current_gw": 17,
     "season": "2026/27",
     "league_id": 199256,
     "total_matches": 144,
-    "next_deadline": "2026-12-26T11:00:00Z"
+    "next_deadline": "2026-12-29T18:00:00Z"
   },
   "standings": [
     {
@@ -13,11 +13,11 @@
       "team": "1. FC Lukasovo",
       "short": "LK",
       "entry": 1436706,
-      "pts": 33,
-      "w": 11,
+      "pts": 36,
+      "w": 12,
       "d": 0,
       "l": 5,
-      "fpl_total": 1024,
+      "fpl_total": 1094,
       "results": [
         {
           "gw": 1,
@@ -146,13 +146,21 @@
           "opp_entry": 125278,
           "opp_fpl": 73,
           "opp_name": "Rudolf Kvapil"
+        },
+        {
+          "gw": 17,
+          "result": "W",
+          "fpl": 70,
+          "opp_entry": 5884187,
+          "opp_fpl": 67,
+          "opp_name": "Martin Holub"
         }
       ],
       "form": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ]
     },
@@ -161,11 +169,11 @@
       "team": "Krampus",
       "short": "MK",
       "entry": 1287745,
-      "pts": 27,
-      "w": 9,
+      "pts": 30,
+      "w": 10,
       "d": 0,
       "l": 7,
-      "fpl_total": 941,
+      "fpl_total": 1009,
       "results": [
         {
           "gw": 1,
@@ -294,13 +302,21 @@
           "opp_entry": 161243,
           "opp_fpl": 85,
           "opp_name": "Jaroslav Bureš"
+        },
+        {
+          "gw": 17,
+          "result": "W",
+          "fpl": 68,
+          "opp_entry": 1277021,
+          "opp_fpl": 67,
+          "opp_name": "Libor Pechoč"
         }
       ],
       "form": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
         "W"
       ]
     },
@@ -312,8 +328,8 @@
       "pts": 26,
       "w": 8,
       "d": 2,
-      "l": 6,
-      "fpl_total": 1013,
+      "l": 7,
+      "fpl_total": 1071,
       "results": [
         {
           "gw": 1,
@@ -442,14 +458,22 @@
           "opp_entry": 1034876,
           "opp_fpl": 83,
           "opp_name": "Marek Palán"
+        },
+        {
+          "gw": 17,
+          "result": "L",
+          "fpl": 58,
+          "opp_entry": 161243,
+          "opp_fpl": 80,
+          "opp_name": "Jaroslav Bureš"
         }
       ],
       "form": [
         "L",
-        "L",
         "D",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -460,8 +484,8 @@
       "pts": 24,
       "w": 8,
       "d": 0,
-      "l": 8,
-      "fpl_total": 974,
+      "l": 9,
+      "fpl_total": 1033,
       "results": [
         {
           "gw": 1,
@@ -590,13 +614,21 @@
           "opp_entry": 394522,
           "opp_fpl": 94,
           "opp_name": "Martin Válek"
+        },
+        {
+          "gw": 17,
+          "result": "L",
+          "fpl": 59,
+          "opp_entry": 125278,
+          "opp_fpl": 79,
+          "opp_name": "Rudolf Kvapil"
         }
       ],
       "form": [
-        "W",
         "L",
         "W",
         "W",
+        "L",
         "L"
       ]
     },
@@ -608,8 +640,8 @@
       "pts": 24,
       "w": 8,
       "d": 0,
-      "l": 8,
-      "fpl_total": 954,
+      "l": 9,
+      "fpl_total": 1021,
       "results": [
         {
           "gw": 1,
@@ -738,11 +770,19 @@
           "opp_entry": 1277021,
           "opp_fpl": 89,
           "opp_name": "Libor Pechoč"
+        },
+        {
+          "gw": 17,
+          "result": "L",
+          "fpl": 67,
+          "opp_entry": 1436706,
+          "opp_fpl": 70,
+          "opp_name": "Lukáš Kapinus"
         }
       ],
       "form": [
         "W",
-        "W",
+        "L",
         "L",
         "L",
         "L"
@@ -753,11 +793,11 @@
       "team": "Yobagoya",
       "short": "JB",
       "entry": 161243,
-      "pts": 19,
-      "w": 6,
+      "pts": 22,
+      "w": 7,
       "d": 1,
       "l": 9,
-      "fpl_total": 975,
+      "fpl_total": 1055,
       "results": [
         {
           "gw": 1,
@@ -886,159 +926,19 @@
           "opp_entry": 1287745,
           "opp_fpl": 86,
           "opp_name": "Michal Krautwurm"
+        },
+        {
+          "gw": 17,
+          "result": "W",
+          "fpl": 80,
+          "opp_entry": 394522,
+          "opp_fpl": 58,
+          "opp_name": "Martin Válek"
         }
       ],
       "form": [
-        "L",
         "W",
         "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "name": "Libor Pechoč",
-      "team": "Četnické humoresky",
-      "short": "LP",
-      "entry": 1277021,
-      "pts": 19,
-      "w": 6,
-      "d": 1,
-      "l": 9,
-      "fpl_total": 974,
-      "results": [
-        {
-          "gw": 1,
-          "result": "W",
-          "fpl": 59,
-          "opp_entry": 394522,
-          "opp_fpl": 57,
-          "opp_name": "Martin Válek"
-        },
-        {
-          "gw": 2,
-          "result": "W",
-          "fpl": 111,
-          "opp_entry": 5884187,
-          "opp_fpl": 80,
-          "opp_name": "Martin Holub"
-        },
-        {
-          "gw": 3,
-          "result": "L",
-          "fpl": 50,
-          "opp_entry": 1287745,
-          "opp_fpl": 54,
-          "opp_name": "Michal Krautwurm"
-        },
-        {
-          "gw": 4,
-          "result": "W",
-          "fpl": 90,
-          "opp_entry": 1436706,
-          "opp_fpl": 76,
-          "opp_name": "Lukáš Kapinus"
-        },
-        {
-          "gw": 5,
-          "result": "L",
-          "fpl": 45,
-          "opp_entry": 1034876,
-          "opp_fpl": 51,
-          "opp_name": "Marek Palán"
-        },
-        {
-          "gw": 6,
-          "result": "D",
-          "fpl": 71,
-          "opp_entry": 125278,
-          "opp_fpl": 71,
-          "opp_name": "Rudolf Kvapil"
-        },
-        {
-          "gw": 7,
-          "result": "L",
-          "fpl": 59,
-          "opp_entry": 161243,
-          "opp_fpl": 70,
-          "opp_name": "Jaroslav Bureš"
-        },
-        {
-          "gw": 8,
-          "result": "L",
-          "fpl": 49,
-          "opp_entry": 394522,
-          "opp_fpl": 53,
-          "opp_name": "Martin Válek"
-        },
-        {
-          "gw": 9,
-          "result": "L",
-          "fpl": 47,
-          "opp_entry": 5884187,
-          "opp_fpl": 55,
-          "opp_name": "Martin Holub"
-        },
-        {
-          "gw": 10,
-          "result": "L",
-          "fpl": 60,
-          "opp_entry": 1287745,
-          "opp_fpl": 72,
-          "opp_name": "Michal Krautwurm"
-        },
-        {
-          "gw": 11,
-          "result": "L",
-          "fpl": 33,
-          "opp_entry": 1436706,
-          "opp_fpl": 48,
-          "opp_name": "Lukáš Kapinus"
-        },
-        {
-          "gw": 12,
-          "result": "L",
-          "fpl": 45,
-          "opp_entry": 1034876,
-          "opp_fpl": 56,
-          "opp_name": "Marek Palán"
-        },
-        {
-          "gw": 13,
-          "result": "W",
-          "fpl": 54,
-          "opp_entry": 125278,
-          "opp_fpl": 46,
-          "opp_name": "Rudolf Kvapil"
-        },
-        {
-          "gw": 14,
-          "result": "W",
-          "fpl": 45,
-          "opp_entry": 161243,
-          "opp_fpl": 36,
-          "opp_name": "Jaroslav Bureš"
-        },
-        {
-          "gw": 15,
-          "result": "L",
-          "fpl": 67,
-          "opp_entry": 394522,
-          "opp_fpl": 81,
-          "opp_name": "Martin Válek"
-        },
-        {
-          "gw": 16,
-          "result": "W",
-          "fpl": 89,
-          "opp_entry": 5884187,
-          "opp_fpl": 77,
-          "opp_name": "Martin Holub"
-        }
-      ],
-      "form": [
-        "L",
-        "W",
         "W",
         "L",
         "W"
@@ -1049,11 +949,11 @@
       "team": "EREKCE ZE STRACHU",
       "short": "RK",
       "entry": 125278,
-      "pts": 17,
-      "w": 5,
+      "pts": 20,
+      "w": 6,
       "d": 2,
       "l": 9,
-      "fpl_total": 973,
+      "fpl_total": 1052,
       "results": [
         {
           "gw": 1,
@@ -1182,12 +1082,176 @@
           "opp_entry": 1436706,
           "opp_fpl": 82,
           "opp_name": "Lukáš Kapinus"
+        },
+        {
+          "gw": 17,
+          "result": "W",
+          "fpl": 79,
+          "opp_entry": 1034876,
+          "opp_fpl": 59,
+          "opp_name": "Marek Palán"
         }
       ],
       "form": [
         "L",
-        "L",
         "D",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "name": "Libor Pechoč",
+      "team": "Četnické humoresky",
+      "short": "LP",
+      "entry": 1277021,
+      "pts": 19,
+      "w": 6,
+      "d": 1,
+      "l": 10,
+      "fpl_total": 1041,
+      "results": [
+        {
+          "gw": 1,
+          "result": "W",
+          "fpl": 59,
+          "opp_entry": 394522,
+          "opp_fpl": 57,
+          "opp_name": "Martin Válek"
+        },
+        {
+          "gw": 2,
+          "result": "W",
+          "fpl": 111,
+          "opp_entry": 5884187,
+          "opp_fpl": 80,
+          "opp_name": "Martin Holub"
+        },
+        {
+          "gw": 3,
+          "result": "L",
+          "fpl": 50,
+          "opp_entry": 1287745,
+          "opp_fpl": 54,
+          "opp_name": "Michal Krautwurm"
+        },
+        {
+          "gw": 4,
+          "result": "W",
+          "fpl": 90,
+          "opp_entry": 1436706,
+          "opp_fpl": 76,
+          "opp_name": "Lukáš Kapinus"
+        },
+        {
+          "gw": 5,
+          "result": "L",
+          "fpl": 45,
+          "opp_entry": 1034876,
+          "opp_fpl": 51,
+          "opp_name": "Marek Palán"
+        },
+        {
+          "gw": 6,
+          "result": "D",
+          "fpl": 71,
+          "opp_entry": 125278,
+          "opp_fpl": 71,
+          "opp_name": "Rudolf Kvapil"
+        },
+        {
+          "gw": 7,
+          "result": "L",
+          "fpl": 59,
+          "opp_entry": 161243,
+          "opp_fpl": 70,
+          "opp_name": "Jaroslav Bureš"
+        },
+        {
+          "gw": 8,
+          "result": "L",
+          "fpl": 49,
+          "opp_entry": 394522,
+          "opp_fpl": 53,
+          "opp_name": "Martin Válek"
+        },
+        {
+          "gw": 9,
+          "result": "L",
+          "fpl": 47,
+          "opp_entry": 5884187,
+          "opp_fpl": 55,
+          "opp_name": "Martin Holub"
+        },
+        {
+          "gw": 10,
+          "result": "L",
+          "fpl": 60,
+          "opp_entry": 1287745,
+          "opp_fpl": 72,
+          "opp_name": "Michal Krautwurm"
+        },
+        {
+          "gw": 11,
+          "result": "L",
+          "fpl": 33,
+          "opp_entry": 1436706,
+          "opp_fpl": 48,
+          "opp_name": "Lukáš Kapinus"
+        },
+        {
+          "gw": 12,
+          "result": "L",
+          "fpl": 45,
+          "opp_entry": 1034876,
+          "opp_fpl": 56,
+          "opp_name": "Marek Palán"
+        },
+        {
+          "gw": 13,
+          "result": "W",
+          "fpl": 54,
+          "opp_entry": 125278,
+          "opp_fpl": 46,
+          "opp_name": "Rudolf Kvapil"
+        },
+        {
+          "gw": 14,
+          "result": "W",
+          "fpl": 45,
+          "opp_entry": 161243,
+          "opp_fpl": 36,
+          "opp_name": "Jaroslav Bureš"
+        },
+        {
+          "gw": 15,
+          "result": "L",
+          "fpl": 67,
+          "opp_entry": 394522,
+          "opp_fpl": 81,
+          "opp_name": "Martin Válek"
+        },
+        {
+          "gw": 16,
+          "result": "W",
+          "fpl": 89,
+          "opp_entry": 5884187,
+          "opp_fpl": 77,
+          "opp_name": "Martin Holub"
+        },
+        {
+          "gw": 17,
+          "result": "L",
+          "fpl": 67,
+          "opp_entry": 1287745,
+          "opp_fpl": 68,
+          "opp_name": "Michal Krautwurm"
+        }
+      ],
+      "form": [
+        "W",
+        "W",
+        "L",
         "W",
         "L"
       ]
@@ -1227,7 +1291,7 @@
       },
       "1436706": {
         "w": 1,
-        "l": 1,
+        "l": 2,
         "d": 0
       }
     },
@@ -1259,7 +1323,7 @@
       },
       "1287745": {
         "w": 0,
-        "l": 2,
+        "l": 3,
         "d": 0
       },
       "1436706": {
@@ -1281,7 +1345,7 @@
       },
       "161243": {
         "w": 0,
-        "l": 1,
+        "l": 2,
         "d": 1
       },
       "125278": {
@@ -1317,7 +1381,7 @@
         "d": 0
       },
       "394522": {
-        "w": 1,
+        "w": 2,
         "l": 0,
         "d": 1
       },
@@ -1364,7 +1428,7 @@
         "d": 0
       },
       "1034876": {
-        "w": 1,
+        "w": 2,
         "l": 1,
         "d": 0
       },
@@ -1402,7 +1466,7 @@
       },
       "125278": {
         "w": 1,
-        "l": 1,
+        "l": 2,
         "d": 0
       },
       "1287745": {
@@ -1423,7 +1487,7 @@
         "d": 0
       },
       "1277021": {
-        "w": 2,
+        "w": 3,
         "l": 0,
         "d": 0
       },
@@ -1455,7 +1519,7 @@
     },
     "1436706": {
       "5884187": {
-        "w": 1,
+        "w": 2,
         "l": 1,
         "d": 0
       },
@@ -1623,48 +1687,41 @@
       "name": "Lukáš Kapinus",
       "best_w": 10,
       "best_l": 4,
-      "current": "1× W"
+      "current": "2× W"
     },
     {
       "entry": 1287745,
       "name": "Michal Krautwurm",
       "best_w": 5,
       "best_l": 3,
-      "current": "1× W"
+      "current": "2× W"
     },
     {
       "entry": 394522,
       "name": "Martin Válek",
       "best_w": 2,
       "best_l": 2,
-      "current": "2× W"
+      "current": "1× L"
     },
     {
       "entry": 1034876,
       "name": "Marek Palán",
       "best_w": 2,
       "best_l": 3,
-      "current": "1× L"
+      "current": "2× L"
     },
     {
       "entry": 5884187,
       "name": "Martin Holub",
       "best_w": 3,
-      "best_l": 3,
-      "current": "3× L"
+      "best_l": 4,
+      "current": "4× L"
     },
     {
       "entry": 161243,
       "name": "Jaroslav Bureš",
       "best_w": 2,
       "best_l": 3,
-      "current": "1× L"
-    },
-    {
-      "entry": 1277021,
-      "name": "Libor Pechoč",
-      "best_w": 2,
-      "best_l": 6,
       "current": "1× W"
     },
     {
@@ -1672,6 +1729,13 @@
       "name": "Rudolf Kvapil",
       "best_w": 3,
       "best_l": 4,
+      "current": "1× W"
+    },
+    {
+      "entry": 1277021,
+      "name": "Libor Pechoč",
+      "best_w": 2,
+      "best_l": 6,
       "current": "1× L"
     }
   ],
@@ -1687,32 +1751,8 @@
           "entry": 5884187,
           "league_pts": 24,
           "gw37_fpl": 0,
-          "naskok": 7,
-          "virtual": 7
-        },
-        "lower": {
-          "name": "Rudolf Kvapil",
-          "team": "EREKCE ZE STRACHU",
-          "short": "RK",
-          "entry": 125278,
-          "league_pts": 17,
-          "gw37_fpl": 0,
-          "naskok": 0,
-          "virtual": 0
-        },
-        "winner": 5884187,
-        "loser": 125278
-      },
-      {
-        "higher": {
-          "name": "Jaroslav Bureš",
-          "team": "Yobagoya",
-          "short": "JB",
-          "entry": 161243,
-          "league_pts": 19,
-          "gw37_fpl": 0,
-          "naskok": 0,
-          "virtual": 0
+          "naskok": 5,
+          "virtual": 5
         },
         "lower": {
           "name": "Libor Pechoč",
@@ -1724,62 +1764,86 @@
           "naskok": 0,
           "virtual": 0
         },
-        "winner": 1277021,
-        "loser": 161243
+        "winner": 5884187,
+        "loser": 1277021
+      },
+      {
+        "higher": {
+          "name": "Jaroslav Bureš",
+          "team": "Yobagoya",
+          "short": "JB",
+          "entry": 161243,
+          "league_pts": 22,
+          "gw37_fpl": 0,
+          "naskok": 2,
+          "virtual": 2
+        },
+        "lower": {
+          "name": "Rudolf Kvapil",
+          "team": "EREKCE ZE STRACHU",
+          "short": "RK",
+          "entry": 125278,
+          "league_pts": 20,
+          "gw37_fpl": 0,
+          "naskok": 0,
+          "virtual": 0
+        },
+        "winner": 161243,
+        "loser": 125278
       }
     ]
   },
   "next_fixtures": [
     {
-      "gw": 17,
+      "gw": 18,
       "home": {
-        "entry": 394522,
-        "name": "Martin Válek",
-        "team": "Fusswaffe"
-      },
-      "away": {
         "entry": 161243,
         "name": "Jaroslav Bureš",
         "team": "Yobagoya"
-      }
-    },
-    {
-      "gw": 17,
-      "home": {
-        "entry": 1436706,
-        "name": "Lukáš Kapinus",
-        "team": "1. FC Lukasovo"
       },
       "away": {
-        "entry": 5884187,
-        "name": "Martin Holub",
-        "team": "Real Mordor ******"
-      }
-    },
-    {
-      "gw": 17,
-      "home": {
-        "entry": 1287745,
-        "name": "Michal Krautwurm",
-        "team": "Krampus"
-      },
-      "away": {
-        "entry": 1277021,
-        "name": "Libor Pechoč",
-        "team": "Četnické humoresky"
-      }
-    },
-    {
-      "gw": 17,
-      "home": {
         "entry": 125278,
         "name": "Rudolf Kvapil",
         "team": "EREKCE ZE STRACHU"
-      },
-      "away": {
+      }
+    },
+    {
+      "gw": 18,
+      "home": {
         "entry": 1034876,
         "name": "Marek Palán",
         "team": "Eskimo brothers"
+      },
+      "away": {
+        "entry": 1287745,
+        "name": "Michal Krautwurm",
+        "team": "Krampus"
+      }
+    },
+    {
+      "gw": 18,
+      "home": {
+        "entry": 1277021,
+        "name": "Libor Pechoč",
+        "team": "Četnické humoresky"
+      },
+      "away": {
+        "entry": 1436706,
+        "name": "Lukáš Kapinus",
+        "team": "1. FC Lukasovo"
+      }
+    },
+    {
+      "gw": 18,
+      "home": {
+        "entry": 5884187,
+        "name": "Martin Holub",
+        "team": "Real Mordor ******"
+      },
+      "away": {
+        "entry": 394522,
+        "name": "Martin Válek",
+        "team": "Fusswaffe"
       }
     }
   ],
@@ -1858,7 +1922,7 @@
       {
         "id": 31,
         "name": "Konsa",
-        "appearances": 47,
+        "appearances": 45,
         "pos": 2,
         "total_points": 63
       },
@@ -1891,6 +1955,13 @@
         "total_points": 83
       },
       {
+        "id": 566,
+        "name": "Silva",
+        "appearances": 29,
+        "pos": 2,
+        "total_points": 76
+      },
+      {
         "id": 346,
         "name": "Calvert-Lewin",
         "appearances": 29,
@@ -1903,13 +1974,6 @@
         "appearances": 28,
         "pos": 2,
         "total_points": 84
-      },
-      {
-        "id": 566,
-        "name": "Silva",
-        "appearances": 28,
-        "pos": 2,
-        "total_points": 76
       },
       {
         "id": 391,
@@ -2375,8 +2439,8 @@
             "gws": 6
           },
           {
-            "id": 31,
-            "name": "Konsa",
+            "id": 566,
+            "name": "Silva",
             "gws": 6
           },
           {
@@ -2435,7 +2499,7 @@
           "14": 45,
           "15": 67,
           "16": 89,
-          "17": 65
+          "17": 67
         },
         "cap_history": [
           {
@@ -2538,7 +2602,7 @@
             "gw": 17,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 65
+            "gw_total": 67
           }
         ],
         "best_gw": [
@@ -2549,7 +2613,7 @@
           11,
           33
         ],
-        "bench_points": 163,
+        "bench_points": 161,
         "hits_cost": 8,
         "transfers": 15
       },
@@ -2828,7 +2892,7 @@
           {
             "id": 31,
             "name": "Konsa",
-            "gws": 10
+            "gws": 9
           },
           {
             "id": 453,
@@ -2920,7 +2984,7 @@
           "14": 36,
           "15": 74,
           "16": 85,
-          "17": 73
+          "17": 80
         },
         "cap_history": [
           {
@@ -3023,7 +3087,7 @@
             "gw": 17,
             "player_id": 411,
             "player": "Haaland",
-            "gw_total": 73
+            "gw_total": 80
           }
         ],
         "best_gw": [
@@ -3034,7 +3098,7 @@
           14,
           36
         ],
-        "bench_points": 128,
+        "bench_points": 121,
         "hits_cost": 8,
         "transfers": 17
       },
