@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T04:43:35.346231+00:00",
+    "updated_at": "2026-12-30T12:23:01.015211+00:00",
     "current_gw": 18,
     "season": "2026/27",
     "league_id": 199256,
@@ -5077,7 +5077,7 @@
       "web_name": "Hadjam",
       "team": 5,
       "element_type": 2,
-      "total_points": 18
+      "total_points": 16
     },
     "624": {
       "web_name": "Cozier-Duberry",
@@ -7969,7 +7969,7 @@
       "web_name": "Tel",
       "team": 19,
       "element_type": 3,
-      "total_points": 32
+      "total_points": 33
     },
     "515": {
       "web_name": "Maddison",
