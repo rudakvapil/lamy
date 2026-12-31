@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T00:48:17.278697+00:00",
+    "updated_at": "2026-12-31T07:30:24.018076+00:00",
     "current_gw": 18,
     "season": "2026/27",
     "league_id": 199256,
@@ -1861,7 +1861,7 @@
         "name": "Rogers",
         "appearances": 106,
         "pos": 3,
-        "total_points": 98
+        "total_points": 97
       },
       {
         "id": 115,
@@ -1980,7 +1980,7 @@
         "name": "B.Fernandes",
         "appearances": 28,
         "pos": 3,
-        "total_points": 102
+        "total_points": 100
       },
       {
         "id": 1,
@@ -4231,7 +4231,7 @@
       "web_name": "Madueke",
       "team": 1,
       "element_type": 3,
-      "total_points": 49
+      "total_points": 48
     },
     "17": {
       "web_name": "Merino",
@@ -5113,7 +5113,7 @@
       "web_name": "Rogers",
       "team": 6,
       "element_type": 3,
-      "total_points": 98
+      "total_points": 97
     },
     "101": {
       "web_name": "Henderson",
@@ -5965,7 +5965,7 @@
       "web_name": "Robinson",
       "team": 10,
       "element_type": 2,
-      "total_points": 40
+      "total_points": 42
     },
     "255": {
       "web_name": "J.Cuenca",
@@ -6943,7 +6943,7 @@
       "web_name": "Nyoni",
       "team": 14,
       "element_type": 3,
-      "total_points": 31
+      "total_points": 33
     },
     "376": {
       "web_name": "Bajcetic",
@@ -7285,7 +7285,7 @@
       "web_name": "Maguire",
       "team": 16,
       "element_type": 2,
-      "total_points": 38
+      "total_points": 40
     },
     "419": {
       "web_name": "Martinez",
@@ -7309,13 +7309,13 @@
       "web_name": "Mazraoui",
       "team": 16,
       "element_type": 2,
-      "total_points": 26
+      "total_points": 24
     },
     "423": {
       "web_name": "Shaw",
       "team": 16,
       "element_type": 2,
-      "total_points": 33
+      "total_points": 35
     },
     "424": {
       "web_name": "Amass",
@@ -7333,7 +7333,7 @@
       "web_name": "B.Fernandes",
       "team": 16,
       "element_type": 3,
-      "total_points": 102
+      "total_points": 100
     },
     "427": {
       "web_name": "Mbeumo",
@@ -7741,7 +7741,7 @@
       "web_name": "Gibbs-White",
       "team": 18,
       "element_type": 3,
-      "total_points": 79
+      "total_points": 80
     },
     "482": {
       "web_name": "Hudson-Odoi",
